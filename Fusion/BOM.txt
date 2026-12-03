@@ -7,11 +7,11 @@ Connector pinout component library modification:
 Modify component Connector_D-Sub/D09S13A4GX00LF component with variant
 Pin drill holes increase size from 35.43307 mil to 37.20472 mil (0.945mm)
 
-x4 M3x16 hex bolts
+x4 M3x16 hex bolts (100-pack)
 https://www.aliexpress.us/item/3256808326585307.html
 
-x4 M3x12 bolt standoffs
+x4 M3x12 bolt standoffs (100-pack)
 https://www.aliexpress.us/item/3256808646822945.html
 
-x4 M3 bolt nuts
+x4 M3 bolt nuts (100-pack)
 https://www.aliexpress.us/item/3256812161155624.html
