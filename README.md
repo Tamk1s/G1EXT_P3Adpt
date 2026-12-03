@@ -49,9 +49,9 @@ Within software using the adapter, joypad accessories can be polled regularly th
 For full details about the availability of the EXT Port, which console models and revisions can be hardware modded to restore it, what games use the EXT Port and on how, please see this [ConsoleMods.org article](https://consolemods.org/wiki/Genesis:List_of_Games_Using_the_EXT_Port). 
 
 ## Building the kit
-[AutoDesk Fusion project files](G1EXT_P3Adpt\Fusion)
-[BOM parts list](Fusion/BOM.txt)
-[Instructions manual](Manual_Doc/Documentation.pdf)
+- [AutoDesk Fusion project files](G1EXT_P3Adpt\Fusion)
+- [BOM parts list](Fusion/BOM.txt)
+- [Instructions manual](Manual_Doc/Documentation.pdf)
 
 ## Purchasing a kit package
 The kit can be purchased through:
