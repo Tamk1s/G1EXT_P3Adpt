@@ -1,5 +1,6 @@
 # G1EXT_P3Adpt
 **Sega Genesis EXT Port Joypad Adapter (Player 3)**
+
 [EagleSoft Ltd. webpage](https://www.eaglesoftltd.com/retro/genesis/hardware-projects/gextp_adpt)
 
 ![Sega Genesis EXT Port Joypad Adapter](Media/EXT_JpadAdpt.jpg)
