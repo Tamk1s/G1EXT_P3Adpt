@@ -4,8 +4,8 @@
 
 ![Sega Genesis EXT Port Joypad Adapter](Media/EXT_JpadAdpt.jpg)
 ![AutoDesk Fusion layout](Media/G1Ext_p3Adpt_Layout.png)
-![PCB Top](Media/OSHPark_Front.png  | width=250)
-![PCB Bottom](Media/OSHPark_Back.png | width=250)
+<img src="Media/OSHPark_Front.png" alt="PCB Top" width="25%">
+<img src="Media/OSHPark_Back.png" alt="PCB Bottom" width="25%">
 
 ## Introduction
 
