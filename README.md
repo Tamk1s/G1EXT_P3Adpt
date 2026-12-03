@@ -11,14 +11,16 @@
 
 The **Sega Genesis EXT Port Joypad Adapter** is an electronics kit designed by GenesisDoes of [EagleSoft Ltd](https://www.eaglesoftltd.com/). It is a Sega Genesis joypad adapter for the EXT Port as found on the back of certain Sega Genesis console models/revisions, and serves as a **Player 3** joypad port in software. Software such as the [Sega Music Joystick Demo](https://backup.segakore.fr/genesiscollective/ShowPage0000000002AA4F3C30.htm) can poll this port as player 3 and can be used to test the functionality of this adapter. Homebrew developers and ROM hackers can also add Player 3 support into their game, or upto 12-player support using x3 Sega Team Players.
 
-(Video playlist)[https://youtube.com/playlist?list=PLbVJaK7ps0SQ&si=11yt_gGeClObqJ5p]
+[Video playlist](https://youtube.com/playlist?list=PLbVJaK7ps0SQ&si=11yt_gGeClObqJ5p)
 
 This kit uses 2 speciality DE-9 male connectors without the screw terminal wings, making the adapter fit snuggly into the narrow hole meant for the EXT Port. It also includes mechanical screws and standoffs to elevate the adapter up to the height of the EXT Port. 
+
 
 **The project includes:**
 - [AutoDesk Fusion](https://www.autodesk.com/products/fusion-360/overview) electronics schematic
 - [Modified component library](Fusion/Connector_D-Sub-MOD.flbr) for connector components
 - [ZIP file](Fusion/G1EXT_P3Adpt_OSHPark.zip) of the PCB ready for manufacture at [OSHPark.com](https://oshpark.com/) .
+
 
 Within software using the adapter, joypad accessories can be polled regularly through the port like with normal joypad ports; however it has its own I/O port memory addresses.
 
@@ -30,6 +32,7 @@ Within software using the adapter, joypad accessories can be polled regularly th
   - TxData - ($A1001A).w
   - RxData - ($A1001C).w
   - Serial Control - ($A1001E).w
+
 
 **EXT Port availability (Sega Genesis console models and revisions):**
 - **Sega Genesis Model 1 revisions**
