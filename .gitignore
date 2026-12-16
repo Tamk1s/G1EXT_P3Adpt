@@ -51,4 +51,4 @@ eagle.epf
 *.lck
 
 #Custom
-BizDev/*.*
+BizDev/
